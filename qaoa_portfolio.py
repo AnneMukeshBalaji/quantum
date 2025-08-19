@@ -3,8 +3,8 @@ import pandas as pd
 import numpy as np
 from qiskit import Aer
 from qiskit.utils import QuantumInstance
-from qiskit.algorithms import QAOA
-from qiskit.algorithms.optimizers import COBYLA
+from qiskit_algorithms import QAOA
+from qiskit_algorithms.optimizers import COBYLA
 from qiskit_optimization import QuadraticProgram
 from qiskit_optimization.algorithms import MinimumEigenOptimizer
 
